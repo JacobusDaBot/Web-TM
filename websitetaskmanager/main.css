@@ -1,0 +1,63 @@
+#body{
+    background-color: rgb(30, 27, 27);
+    color:rgb(31, 107, 1)
+}
+#paragraph,h1,h2,h3,h6,h4,h5,p{
+    color: white;
+
+}
+.myChart,.clscores{
+    background-color: rgb(0, 0, 0);
+   /* width:"50px" ;
+    height:"50px";*/
+    
+}
+button{
+  background-color: rgb(0, 0, 0);
+  color:rgb(255, 255, 255)
+}
+/*table,*/th,tr,td{
+    border-width: 3px ;
+    border-color:  rgb(0, 0, 0);
+    border-style: solid;
+    
+}
+.slidecontainer {
+    width: 100%;
+  }
+  
+  .slider {
+    
+    width: 100%;
+    height: 10px;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 5px;
+    background: #d3d3d3;
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+  }
+  
+  .slider:hover {
+    opacity: 1;
+  }
+  
+  .slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 23px;
+    height: 24px;
+    border: 0;
+    /*background: url('contrasticon.png');*/
+    cursor: pointer;
+  }
+  
+  .slider::-moz-range-thumb {
+    width: 23px;
+    height: 24px;
+    border: 0;
+   /* background: url('contrasticon.png');*/
+    cursor: pointer;
+  }

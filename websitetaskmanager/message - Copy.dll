@@ -1,0 +1,24 @@
+{
+    "swapused": "0MB",
+    "swaptotal": "0GB",
+    "memused": "0GB",
+    "memtotal": "0GB",
+    "cpupercent": 0,
+    "mempercent": 0,
+    "swappercent": 0,
+    "cores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "messagetext": "==========Disk Information========== <br> Device: C:\\ <br> Percentage: 0% <br> ==== <br> Device: D:\\ <br> Percentage: 0% <br> ==== <br> "
+}

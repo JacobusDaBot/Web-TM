@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+
+    <script src="main.js">
+    </script>
+    <title>Title</title>
+    <!--<script src="onlinemodule.js"></script>-->
+</head>
+
+<body id="body">
+
+    <table>
+        <tr>
+
+            <td>
+                <p id="charts"></p>
+            </td>
+
+            <td>
+                <table>
+                    <tr>
+                        <td>
+                            <button id="resourcevalues" onclick="changepercent()">change resource value to VALUE</button>
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="slidecontainer">
+                                <p>minutes: <span id="demo"></span></p>
+                                <input type="range" min="1" max="10" value="2" class="slider" id="myRange">
+
+                            </div>
+
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td>
+                            <p id="paragraph"></p>
+                        </td>
+
+                    </tr>
+                </table>
+            </td>
+            <td rowspan="3">
+                <table>
+                    <tr id="coresrow"></tr>
+                </table>
+                <p id="pcores"></p>
+            </td>
+        </tr>
+
+    </table>
+    <link rel="stylesheet" href="main.css"></link>
+</body>
+
+</html>
